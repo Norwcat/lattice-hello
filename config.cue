@@ -1,4 +1,6 @@
 package components
 
-#Settings: greeting!: string & !=""
-facts: egress: []
+import "strings"
+
+#Settings: greeting!: string & strings.MinRunes(1)
+facts: egress:        []
