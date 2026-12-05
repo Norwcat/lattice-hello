@@ -1,8 +1,4 @@
 package components
 
-#Instance: {
-	#Envelope
-	component: "hello"
-	greeting!: string & !=""
-	egress:    []
-}
+#Instance: greeting!: string & !=""
+facts: egress: []

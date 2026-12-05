@@ -1,8 +1,7 @@
 package components
 
-inputs:           #Inputs & {files: close({})}
-selectedInstance: inputs.instance
-_web:             #Web & {"inputs": inputs}
+inputs: #Inputs & {files: close({})}
+_web:   #Web & {"inputs": inputs}
 let labels = _web.labels
 
 bundle: [_web.service, {

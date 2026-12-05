@@ -9,6 +9,8 @@ The app has no dependencies. Run its tests with Node 26.
 
 The app listens on port 8080. Lattice uses product.cue and config.cue to
 resolve the instance and content/bundle.cue to render it. These files
-join the platform's components package and use its #Envelope, #Inputs
-and #Web contracts. Book the repository's commit and root tree to deploy
-it, and set the instance's greeting in the installation.
+join the platform's components package and use its #Instance, facts,
+#Inputs and #Web contracts: config.cue declares in #Instance what a
+booking sets, the greeting, and fixes its egress among its facts. Book
+the repository's commit and root tree to deploy it, and set the
+instance's greeting in the installation.
