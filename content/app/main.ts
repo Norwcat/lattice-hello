@@ -9,5 +9,5 @@ export function hello(greeting: string) {
 }
 
 if (import.meta.main) {
-  hello(process.env.GREETING ?? "Hallo").listen(8080, "0.0.0.0");
+  hello(JSON.parse(process.env.SETTINGS!).greeting).listen(8080, "0.0.0.0");
 }

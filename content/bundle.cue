@@ -22,7 +22,7 @@ bundle: [_web.service, {
 					name:    "hello"
 					image:   inputs.images.app
 					command: ["/nodejs/bin/node", "/app/main.ts"]
-					env:     [{name: "GREETING", value: inputs.instance.greeting}]
+					env:     (#Process & {"inputs": inputs}).env
 					ports:   [{name: "http", containerPort: 8080}]
 					readinessProbe: httpGet: {path: "/health", port: "http"}
 					resources:       {requests: {cpu: "10m", memory: "32Mi"}, limits: memory: "128Mi"}

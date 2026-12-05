@@ -1,4 +1,4 @@
 package components
 
-#Instance: greeting!: string & !=""
+#Settings: greeting!: string & !=""
 facts: egress: []
